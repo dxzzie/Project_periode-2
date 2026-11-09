@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="../CSS/contact.css">
+</head>
+<body>
+    <header>
+        <h1 class="Header">Contact</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h2>Contact info</h2>
+    <p>
+        If you have any questions or you just really wanna talk to me :), here are the platforms
+        you can reach me on!
+    </p>
+    <table>
+        <tr>
+            <th>Platform</th>
+            <th>Username</th>
+        </tr>
+        <tr>
+            <td>Discord</td>
+            <td><a href="https://discord.com/users/dxzzie_jayy" target="_blank">dxzzie_jayy</a></td>
+        </tr>
+        <tr>
+            <td>Instagram</td>
+            <td><a href="https://www.instagram.com/kingjaydan300" target="_blank">@kingjaydan300</a></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><a href="mailto:jaydan.delannoy@gmail.com" target="_blank">jaydan.delannoy@gmail.com</a></td>
+        </tr>
+    </table>
+    <h2>Send me a message</h2>
+    <form class="contact-form">
+        <label for="full-name">Full name</label>
+        <input type="text" id="full-name" name="full-name" autocomplete="name" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Send message</button>
+    </form>
+    <footer>
+        <p>&copy; 2026 Made By Jaydan. All rights reserved.</p>
+        <p>Take a look around!</p>
+    </footer>
+</body>
+</html>
+<script>
+    const form = document.querySelector(".contact-form");
+
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+        alert("Thank you for your message!");
+    });
+</script>

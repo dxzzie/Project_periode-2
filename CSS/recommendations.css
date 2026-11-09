@@ -1,0 +1,126 @@
+body {
+    background-image: url('background picture.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: fira sans, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    background-image: url('Header-picture.png');
+    background-size: cover;
+    padding: 8px;
+    display: flex;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#tarrel {
+    display: block;
+    height: 200px;
+    padding: 70px;
+    background-color: rgba(102, 35, 126, 0.6);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10%;
+}
+
+#yuh {
+    width: 450px;
+    height: 350px;
+    border-radius: 10%;
+}
+
+.text {
+    width: 300px;
+}
+
+#Here {
+    width: 300px;
+}
+
+.Logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    justify-self: start;
+    margin-right: 10px;
+}
+
+.poeps {
+    display: flex;
+    justify-content: center;
+}
+
+.poep {
+    display: block;
+    width: 200px;
+    height: 250px;
+    padding: 70px;
+    background-color: rgba(102, 35, 126, 0.6);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10%;
+}
+
+.diaree {
+    width: 50px;
+    height: 50px;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    margin: 50px;
+    padding: 20px;
+}
+
+div {
+    display: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 20px;
+}
+
+h2 {
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p {
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer {
+    background-image: url('Header-picture.png');
+    background-size: cover;
+    margin-top: auto;
+    padding: 8px;
+}
+footer p {
+    color:white;
+    text-align: center;
+
+}
