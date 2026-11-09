@@ -1,5 +1,5 @@
 body {
-    background-image: url('background picture.png');
+    background-image: url('../Images/background picture.png');
     background-size: cover;
     background-repeat: no-repeat;
     margin: 0;
@@ -10,7 +10,7 @@ body {
 }
 
 header {
-    background-image: url('Header-picture.png');
+    background-image: url('../Images/Header-picture.png');
     background-size: cover;
     padding: 8px;
     display: grid;
@@ -109,7 +109,7 @@ a {
 }
 
 footer {
-    background-image: url('Header-picture.png');
+    background-image: url('../Images/Header-picture.png');
     background-size: cover;
     margin-top: auto;
     padding: 8px;
