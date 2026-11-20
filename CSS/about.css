@@ -9,6 +9,10 @@ body {
     font-family: fira sans, Verdana, Geneva, Tahoma, sans-serif;
 }
 
+body.dark-mode {
+    background-image: url('../Images/Background_dark.png');
+}
+
 header {
     background-image: url('../Images/Header-picture.png');
     background-size: cover;

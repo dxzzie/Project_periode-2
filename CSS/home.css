@@ -9,6 +9,10 @@ body {
     font-family: fira sans, Verdana, Geneva, Tahoma, sans-serif;
 }
 
+body.dark-mode {
+    background-image: url('../Images/Background_dark.png');
+}
+
 header {
     background-image: url('../Images/Header-picture.png');
     background-size: cover;
@@ -106,6 +110,32 @@ a {
 
 .card:hover {
     background-color:  rgba(41, 5, 54, 0.238);
+}
+
+.cookieBox {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2000;
+    display: block;
+    box-sizing: border-box;
+    width: 350px;
+    max-width: calc(100vw - 32px);
+    padding: 20px;
+    margin: 0;
+    border-radius: 10px;
+    background-color: rgba(48, 8, 66, 0.96);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    text-align: center;
+}
+
+#accept-cookies, #decline-cookies {
+    background-color: rgba(73, 10, 103, 0.96);
+    border-radius: 10%;
+    border-color: rgba(73, 10, 103, 0.96);
+    margin: 5px;
+
 }
 
 footer {
