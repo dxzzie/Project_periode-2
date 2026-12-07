@@ -135,3 +135,57 @@ footer p {
     text-align: center;
 
 }
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        position: sticky;
+        top: 0;
+        margin: 8px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+    }
+
+    section {
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: center;
+        margin: 24px 16px;
+        padding: 0;
+    }
+
+    div {
+        box-sizing: border-box;
+        width: 100%;
+        margin: 12px 0;
+        text-align: center;
+    }
+
+    #tarrel,
+    .poep {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        padding: 24px;
+    }
+
+    #yuh,
+    #Here,
+    .text {
+        box-sizing: border-box;
+        width: min(100%, 450px);
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .poeps {
+        flex-direction: column;
+        align-items: center;
+    }
+}
