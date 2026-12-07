@@ -1,6 +1,26 @@
 const toggleThemeButton = document.getElementById("dark-mode");
 
-toggleThemeButton.addEventListener("click", function () {
-    document.body.classList.toggle("dark-mode");
-});
+if (toggleThemeButton) {
+    toggleThemeButton.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+    });
+}
 
+const greetingTime = document.getElementById("greeting");
+
+if (greetingTime) {
+    const hour = new Date().getHours();
+    let greeting;
+
+    if (hour >= 6 && hour < 12) {
+        greeting = "Good morning";
+    } else if (hour >= 12 && hour < 18) {
+        greeting = "Good afternoon";
+    } else if (hour >= 18 && hour < 24) {
+        greeting = "Good evening";
+    } else {
+        greeting = "Good night";
+    }
+
+    greetingTime.textContent = greeting;
+}
