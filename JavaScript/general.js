@@ -1,8 +1,17 @@
 const toggleThemeButton = document.getElementById("dark-mode");
+const savedDarkMode = localStorage.getItem("dark-mode") === "true";
+
+if (savedDarkMode) {
+    document.body.classList.add("dark-mode");
+}
 
 if (toggleThemeButton) {
     toggleThemeButton.addEventListener("click", function () {
         document.body.classList.toggle("dark-mode");
+        localStorage.setItem(
+            "dark-mode",
+            String(document.body.classList.contains("dark-mode"))
+        );
     });
 }
 
