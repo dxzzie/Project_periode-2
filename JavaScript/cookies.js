@@ -1,18 +1,24 @@
 console.log("Cookies script loaded");
 
-let buttonAccept = document.getElementById("accept-cookies");
-let buttonDecline = document.getElementById("decline-cookies");
+const cookieBox = document.querySelector(".cookieBox");
+const buttonAccept = document.getElementById("accept-cookies");
+const buttonDecline = document.getElementById("decline-cookies");
+const savedChoice = localStorage.getItem("cookies_accepted");
+
+if (savedChoice === "true" || savedChoice === "false") {
+    cookieBox.style.display = "none";
+}
 
 buttonAccept.addEventListener("click", function() {
-    document.cookie = "cookies_accepted=true; expires=Fri, 31 Dec 9999 23:59:59 GMT; path=/";
+    localStorage.setItem("cookies_accepted", "true");
     alert("You have accepted cookies.");
-    document.querySelector(".cookieBox").style.display = "none";
+    cookieBox.style.display = "none";
     console.log("Cookies accepted");
 });
 
 buttonDecline.addEventListener("click", function() {
-    document.cookie = "cookies_accepted=false; expires=Fri, 31 Dec 9999 23:59:59 GMT; path=/";
+    localStorage.setItem("cookies_accepted", "false");
     alert("You have declined cookies.");
-    document.querySelector(".cookieBox").style.display = "none";
+    cookieBox.style.display = "none";
     console.log("Cookies declined");
 });
