@@ -36,6 +36,10 @@ nav ul {
     padding: 0;
 }
 
+.menu-toggle {
+    display: none;
+}
+
 nav a {
     color: white;
     text-decoration: none;
@@ -146,9 +150,46 @@ footer p {
         margin: 8px;
     }
 
+    .menu-toggle {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 36px;
+        height: 30px;
+        padding: 5px;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        border-radius: 2px;
+        background: white;
+    }
+
+    .menu-toggle:focus-visible {
+        outline: 2px solid white;
+        outline-offset: 3px;
+    }
+
+    header.menu-ready nav:not(.is-open) {
+        display: none;
+    }
+
+    nav {
+        width: 100%;
+    }
+
     nav ul {
+        flex-direction: column;
+        align-items: center;
         justify-content: center;
-        flex-wrap: wrap;
         gap: 10px 16px;
     }
 

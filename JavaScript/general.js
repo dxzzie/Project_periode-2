@@ -24,3 +24,17 @@ if (greetingTime) {
 
     greetingTime.textContent = greeting;
 }
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.getElementById("main-navigation");
+
+if (menuToggle && navigation) {
+    menuToggle.closest("header").classList.add("menu-ready");
+
+    menuToggle.addEventListener("click", function () {
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+
+        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+        navigation.classList.toggle("is-open", !isExpanded);
+    });
+}
